@@ -1,28 +1,24 @@
-import { Box, Typography } from "@mui/material"
+import { Box, Typography } from "@mui/material";
 
-export default function PageContainer({title, children}){
-    return(
-        <Box
-            sx={{
-                width: "100%",
-                maxWidth: "100%"
-            }}
-        >
-            <Typography
-                variant="h4"
-                sx={{
-                    mb: 3,
-                    fontSize:{
-                        xs: "1.6rem",
-                        md: "2rem"
-                    },
-                }}
-            >
-                {title}
-            </Typography>
+export default function PageContainer({ title, children }) {
+  return (
+    <Box>
 
-            {children}
+      <Typography
+        variant="h4"
+        sx={{
+          mb: 3,
+          fontSize: {
+            xs: "1.6rem",
+            md: "2rem",
+          }
+        }}
+      >
+        {title}
+      </Typography>
 
-        </Box>
-    );
+      {children}
+
+    </Box>
+  );
 }
