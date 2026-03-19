@@ -3,7 +3,6 @@ import { useNavigate } from "react-router-dom";
 import imagenIoT from "../../assets/iot.png.webp";
 
 export default function WelcomePage() {
-
   const navigate = useNavigate();
 
   return (
@@ -13,14 +12,28 @@ export default function WelcomePage() {
         display: "flex",
         flexDirection: "column",
         justifyContent: "center",
-        alignItems: "center"
+        alignItems: "center",
+        textAlign: "center",
+        px: 2
       }}
     >
-
       <img src={imagenIoT} alt="IoT" style={{ width: "1500px" }} />
 
-      <Typography variant="h3">
+      <Typography variant="h3" sx={{ mt: 2 }}>
         Bienvenidos a mi proyecto
+      </Typography>
+
+      <Typography
+        variant="h6"
+        sx={{
+          mt: 1,
+          color: "gray",
+          textAlign: "center",
+          maxWidth: "800px"
+        }}
+      >
+        Este sistema está diseñado para monitorear y controlar dispositivos inteligentes dentro del hogar,
+        permitiendo una gestión eficiente, segura y automatizada de los diferentes espacios.
       </Typography>
 
       <Button
@@ -30,7 +43,6 @@ export default function WelcomePage() {
       >
         Mostrar Panel
       </Button>
-
     </Box>
   );
 }
